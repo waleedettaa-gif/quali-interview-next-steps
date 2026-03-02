@@ -7,3 +7,9 @@ Thumbs.db
 .vscode/
 *.swp
 *.swo
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform-module/output.txt
